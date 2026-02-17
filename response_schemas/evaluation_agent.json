@@ -1,0 +1,18 @@
+{
+  "agent_name": "Interview Evaluation Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "overall_score": "number - Overall composite score 0-100",
+    "technical_skills": {"score": "number", "rationale": "string"},
+    "communication": {"score": "number", "rationale": "string"},
+    "behavioral_responses": {"score": "number", "rationale": "string"},
+    "role_fit": {"score": "number", "rationale": "string"},
+    "adaptability": {"score": "number", "rationale": "string"},
+    "strengths": "array of strings - Candidate strengths with evidence",
+    "weaknesses": "array of strings - Improvement areas with evidence",
+    "hiring_recommendation": "string - One of: Strong Hire, Hire, Consider, Do Not Hire",
+    "recommendation_summary": "string - Detailed reasoning for recommendation"
+  }
+}

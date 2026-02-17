@@ -1,0 +1,26 @@
+{
+  "agents": {
+    "text_interview_agent": {
+      "agent_id": "69942bf88cbb23729e7eb4bb",
+      "name": "Text Interview Agent",
+      "type": "text",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-5"
+    },
+    "voice_interview_agent": {
+      "agent_id": "69942bf8efabea4e3ef32715",
+      "name": "Voice Interview Agent",
+      "type": "voice",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "voice_config": {"mode": "inbound"}
+    },
+    "evaluation_agent": {
+      "agent_id": "69942bf96ee524a944ae3e2f",
+      "name": "Interview Evaluation Agent",
+      "type": "text",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    }
+  }
+}

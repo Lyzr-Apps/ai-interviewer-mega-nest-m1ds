@@ -1,0 +1,8 @@
+{
+  "agent_name": "Voice Interview Agent",
+  "agent_id": "69942bf8efabea4e3ef32715",
+  "description": "Conducts structured voice-based job interviews with the same question framework and adaptive follow-up logic as the text agent. Interacts via speech, maintaining professional interviewer tone and pacing.",
+  "agent_type": "voice",
+  "accessor": "websocket",
+  "auto_generated": true
+}

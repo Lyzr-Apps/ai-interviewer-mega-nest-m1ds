@@ -1,0 +1,11 @@
+{
+  "agent_name": "Voice Interview Agent",
+  "agent_type": "voice",
+  "accessor": "voice",
+  "has_module_outputs": false,
+  "schema": {
+    "message": "string - The interviewer's spoken response",
+    "current_dimension": "string - Current evaluation dimension",
+    "is_complete": "boolean - Whether interview is complete"
+  }
+}

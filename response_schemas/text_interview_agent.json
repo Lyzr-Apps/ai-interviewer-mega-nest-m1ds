@@ -1,0 +1,13 @@
+{
+  "agent_name": "Text Interview Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "message": "string - The interviewer's response or question",
+    "current_dimension": "string - Current evaluation dimension (Technical Skills, Communication, Behavioral, Role Fit, Adaptability, Introduction, Conclusion)",
+    "question_number": "number - Current question number",
+    "total_questions": "number - Estimated total questions",
+    "is_complete": "boolean - Whether interview is complete"
+  }
+}

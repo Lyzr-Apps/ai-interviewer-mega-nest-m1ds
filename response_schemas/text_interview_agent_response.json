@@ -1,0 +1,22 @@
+{
+  "agent_name": "Text Interview Agent",
+  "agent_id": "69942bf88cbb23729e7eb4bb",
+  "description": "Conducts structured text-based job interviews by asking tailored questions across technical, behavioral, situational, communication, and role-fit dimensions. Adapts follow-up questions based on candidate responses.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "current_dimension": "string",
+    "question_number": "number",
+    "total_questions": "number",
+    "is_complete": "boolean"
+  },
+  "example_response": {
+    "message": "The interviewer's response or question to the candidate",
+    "current_dimension": "The current evaluation dimension being explored (Technical Skills, Communication, Behavioral, Role Fit, Adaptability, Introduction, Conclusion)",
+    "question_number": 0,
+    "total_questions": 0,
+    "is_complete": false
+  }
+}
